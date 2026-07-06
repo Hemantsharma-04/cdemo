@@ -27,11 +27,11 @@ export default function Home(){
                     padding:"10px",
                     margin:"auto"
                 }}>
-                    onclick={()=>{
-                        setStatus(!status)
-                    }}
+                
+                        
                     
-                     status && <div style={{
+                    
+                      <div style={{
                         position:"relative",
                         top:"0px",
                         left:"230px",
